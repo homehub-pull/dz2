@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notebook
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="notebook.xsd">
+  <offices>
+    <office code="off1">Офис на Арбате</office>
+    <office code="off2">Офис у метро Сокол</office>
+  </offices>
+  <person id="p1" office="off1">
+    <name>
+      <first>Анна</first>
+      <surname>Иванова</surname>
+    </name>
+    <address>
+      <city>Москва</city>
+      <street>ул. Тверская, 12</street>
+      <index>125009</index>
+    </address>
+    <phones>
+      <phone type="work">495-12-34</phone>
+      <phone type="home">916-55-77</phone>
+    </phones>
+  </person>
+  <person id="p2" office="off2">
+    <name>
+      <first>Пётр</first>
+      <surname>Сидоров</surname>
+    </name>
+    <address>
+      <index>125080</index>
+      <street>ул. Балтийская, 3</street>
+      <city>Москва</city>
+    </address>
+    <phones>
+      <phone>903-11-22</phone>
+    </phones>
+  </person>
+  <person id="p3" office="off1">
+    <name>
+      <first>Мария</first>
+      <surname>Козлова</surname>
+    </name>
+    <address>
+      <street>пр. Мира, 45</street>
+      <city>Москва</city>
+      <index>129090</index>
+    </address>
+    <phones/>
+  </person>
+</notebook>
